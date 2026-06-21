@@ -10,7 +10,7 @@
     git clone https://github.com/ваш_юзернейм/excel-automation-gui.git
     cd excel-automation-gui
 
-    ## Использование
+## Использование
 
 1.  После запуска программы откроется небольшое окно.
 2.  Введите любой текст в поле ввода.
